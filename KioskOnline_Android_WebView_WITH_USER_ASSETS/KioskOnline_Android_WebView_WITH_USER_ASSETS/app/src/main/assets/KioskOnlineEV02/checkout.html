@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KioskOnline · Pago</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html"><span class="brand-logo" aria-hidden="true"></span><span>KioskOnline</span></a>
+      <nav>
+        <ul>
+          <li><a href="categorias.html">Categorías</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="carrito.html">Carrito <span class="badge" data-cart-count>0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Datos de entrega</h1>
+
+    <form id="checkout-form" class="card" novalidate>
+      <label for="n">Nombre</label>
+      <input id="n" required />
+
+      <label for="d">Dirección</label>
+      <input id="d" required />
+
+      <label for="p">Método de pago</label>
+      <select id="p">
+        <option>Contraentrega</option>
+        <option>Tarjeta (simulado)</option>
+      </select>
+
+      <p style="margin-top:.8rem">
+        <button class="btn btn-primary" type="submit">Finalizar compra</button>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

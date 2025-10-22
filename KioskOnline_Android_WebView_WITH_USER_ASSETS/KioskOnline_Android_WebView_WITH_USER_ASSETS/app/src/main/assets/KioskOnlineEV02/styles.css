@@ -1,0 +1,5 @@
+
+
+/* watermark logo bottom-left */
+body::after{content:"";position:fixed;left:12px;bottom:12px;width:160px;height:120px;background:url('logo.png') no-repeat left bottom / contain;opacity:.08;pointer-events:none;z-index:0}
+header, main, footer { position: relative; z-index: 1; }

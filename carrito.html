@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KioskOnline · Carrito</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <a class="brand" href="index.html"><span class="brand-logo" aria-hidden="true"></span><span>KioskOnline</span></a>
+      <nav>
+        <ul>
+          <li><a href="categorias.html">Categorías</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="carrito.html" aria-current="page">Carrito <span class="badge" data-cart-count>0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Carrito</h1>
+    <div class="grid grid-2">
+      <section class="card">
+        <h2>Productos</h2>
+        <div id="cart-list" class="list"></div>
+      </section>
+
+      <aside class="card">
+        <h2>Resumen</h2>
+        <div id="cart-totals" class="kb"></div>
+        <p><a class="btn btn-primary" href="checkout.html">Continuar</a></p>
+      </aside>
+    </div>
+    <script>document.addEventListener('DOMContentLoaded', renderCart);</script>
+
+    <footer class="kb" style="margin-top:1rem;border-top:1px solid #1f2a37;padding-top:1rem">
+      Prototipo GA6-220501096-AA3-EV02.
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<header class="header" role="banner">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <button class="btn btn-primary" onclick="addToCart('p1','Hamburguesa',18000)">Agregar</button>
+  <div class="header-inner container" aria-label="Barra superior">
+    <a class="brand" href="index.html" aria-label="Inicio KioskOnline">
+      <span class="brand-logo" aria-hidden="true"></span>
+      <span>KioskOnline</span>
+    </a>
+    <nav role="navigation" aria-label="Principal">
+      <!-- ... -->
+<div class="item">
+  <div class="meta">
+    <strong>Hamburguesa</strong>
+    <span class="kb">Doble carne</span>
+  </div>
+  <div>
+    <span class="price">$18.000</span>
+    <button class="btn btn-primary" onclick="addToCart('p1','Hamburguesa',18000)">Agregar</button>
+  </div>
+</div>
+      <ul>
+        <li><a href="categorias.html" >Categorías</a></li>
+        <li><a href="productos.html" aria-current="page">Productos</a></li>
+        <li><a href="carrito.html" >Carrito <span class="badge" data-cart-count>0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Productos · KioskOnline</title><link rel="stylesheet" href="assets/styles.css"><script defer src="assets/app.js"></script></head><body><main id="contenido" class="container" tabindex="-1"><h1>Productos</h1><section id='fastfood' class='card'><h2>Comidas rápidas</h2><div class='list'><div class='item'><div class='meta'><strong>Hamburguesa</strong></div><div><span class='price'>$ 18.000</span> <button class='btn btn-primary' onclick="addToCart('p1','Hamburguesa',18000)">Agregar</button></div></div></div></section><section id='pets' class='card'><h2>Mascotas</h2><div class='list'><div class='item'><div class='meta'><strong>Concentrado 1kg</strong></div><div><span class='price'>$ 22.000</span> <button class='btn btn-primary' onclick="addToCart('p2','Concentrado 1kg',22000)">Agregar</button></div></div></div></section></main><footer role='contentinfo' class='container kb'><p>Prototipo GA6-220501096-AA3-EV02.</p></footer></body></html>
+
+<!-- dentro de productos.html -->
+<link rel="stylesheet" href="styles.css" />
+<script defer src="app.js"></script>
